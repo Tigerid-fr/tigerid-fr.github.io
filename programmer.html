@@ -11,10 +11,10 @@
   <style>
     .level-tab-content { display: none; }
     .level-tab-content.active { display: block; }
-    .level-switcher { display: flex; gap: 12px; justify-content: center; margin-bottom: 40px; }
-    .level-btn { background: rgba(139, 92, 246, 0.08); border: 1px solid rgba(139, 92, 246, 0.3); color: #cbd5e1; padding: 10px 24px; border-radius: 8px; font-family: var(--font-code); font-weight: 600; cursor: pointer; transition: var(--speed-fast); }
-    .level-btn.active, .level-btn:hover { background: var(--gradient-main); color: #fff; border-color: transparent; box-shadow: 0 0 18px rgba(139, 92, 246, 0.45); }
-    .trace-box { background: rgba(8, 7, 18, 0.7); padding: 15px; border-radius: var(--radius-soft); border: 1px dashed var(--border-light); }
+    .level-switcher { display: flex; gap: 12px; justify-content: center; margin-bottom: 40px; flex-wrap: wrap; }
+    .level-btn { background: rgba(244, 63, 94, 0.08); border: 1px solid rgba(244, 63, 94, 0.35); color: #cbd5e1; padding: 10px 24px; border-radius: 8px; font-family: var(--font-code); font-weight: 600; cursor: pointer; transition: var(--speed-fast); }
+    .level-btn.active, .level-btn:hover { background: var(--gradient-main); color: #fff; border-color: transparent; box-shadow: 0 0 18px rgba(244, 63, 94, 0.45); }
+    .trace-box { background: rgba(8, 7, 18, 0.75); padding: 15px; border-radius: var(--radius-soft); border: 1px dashed var(--border-light); }
   </style>
 </head>
 <body>
@@ -53,9 +53,7 @@
         </div>
       </div>
 
-      <!-- ========================================================
-           CONTENU NIVEAU 2 (BUT 2 - 5 AC OFFICIELS)
-      ======================================================== -->
+      <!-- CONTENU NIVEAU 2 (BUT 2 - 5 AC OFFICIELS) -->
       <div id="level-2" class="container level-tab-content active">
         <div class="timeline-track">
 
@@ -79,8 +77,8 @@
                 <div class="col-lg-4 text-center">
                   <div class="trace-box">
                     <h5 style="font-size: 12px; color: var(--text-muted); text-transform: uppercase;">Trace Pertinente</h5>
-                    <img src="assets/img/trace-ac2301.jpg" alt="Automatisation Scripts" class="img-fluid rounded" onerror="this.src='https://via.placeholder.com/300x180/0d0c1d/8b5cf6?text=TRACE+AC23.01'">
-                    <span style="display: block; font-size: 10px; color: #a78bfa; margin-top: 8px; font-family: var(--font-code);">[Extrait Script Python & Logs d'Exécution]</span>
+                    <img src="assets/img/trace-ac2301.jpg" alt="Automatisation Scripts" class="img-fluid rounded" onerror="this.src='https://via.placeholder.com/300x180/0d0c1d/f43f5e?text=TRACE+AC23.01'">
+                    <span style="display: block; font-size: 10px; color: #fb7185; margin-top: 8px; font-family: var(--font-code);">[Extrait Script Python & Logs d'Exécution]</span>
                   </div>
                 </div>
               </div>
@@ -107,8 +105,8 @@
                 <div class="col-lg-4 text-center">
                   <div class="trace-box">
                     <h5 style="font-size: 12px; color: var(--text-muted); text-transform: uppercase;">Trace Pertinente</h5>
-                    <img src="assets/img/trace-ac2302.jpg" alt="Application Web Flask" class="img-fluid rounded" onerror="this.src='https://via.placeholder.com/300x180/0d0c1d/8b5cf6?text=TRACE+AC23.02'">
-                    <span style="display: block; font-size: 10px; color: #a78bfa; margin-top: 8px; font-family: var(--font-code);">[Architecture MVC Flask & Interface Web]</span>
+                    <img src="assets/img/trace-ac2302.jpg" alt="Application Web Flask" class="img-fluid rounded" onerror="this.src='https://via.placeholder.com/300x180/0d0c1d/f43f5e?text=TRACE+AC23.02'">
+                    <span style="display: block; font-size: 10px; color: #fb7185; margin-top: 8px; font-family: var(--font-code);">[Architecture MVC Flask & Interface Web]</span>
                   </div>
                 </div>
               </div>
@@ -135,8 +133,8 @@
                 <div class="col-lg-4 text-center">
                   <div class="trace-box">
                     <h5 style="font-size: 12px; color: var(--text-muted); text-transform: uppercase;">Trace Pertinente</h5>
-                    <img src="assets/img/trace-ac2303.jpg" alt="Programmation Sockets" class="img-fluid rounded" onerror="this.src='https://via.placeholder.com/300x180/0d0c1d/8b5cf6?text=TRACE+AC23.03'">
-                    <span style="display: block; font-size: 10px; color: #a78bfa; margin-top: 8px; font-family: var(--font-code);">[Capture Échanges Sockets TCP & Code Python]</span>
+                    <img src="assets/img/trace-ac2303.jpg" alt="Programmation Sockets" class="img-fluid rounded" onerror="this.src='https://via.placeholder.com/300x180/0d0c1d/f43f5e?text=TRACE+AC23.03'">
+                    <span style="display: block; font-size: 10px; color: #fb7185; margin-top: 8px; font-family: var(--font-code);">[Capture Échanges Sockets TCP & Code Python]</span>
                   </div>
                 </div>
               </div>
@@ -163,8 +161,8 @@
                 <div class="col-lg-4 text-center">
                   <div class="trace-box">
                     <h5 style="font-size: 12px; color: var(--text-muted); text-transform: uppercase;">Trace Pertinente</h5>
-                    <img src="assets/img/trace-ac2304.jpg" alt="Administration SGBD" class="img-fluid rounded" onerror="this.src='https://via.placeholder.com/300x180/0d0c1d/8b5cf6?text=TRACE+AC23.04'">
-                    <span style="display: block; font-size: 10px; color: #a78bfa; margin-top: 8px; font-family: var(--font-code);">[Console PostgreSQL Privilèges & pg_dump]</span>
+                    <img src="assets/img/trace-ac2304.jpg" alt="Administration SGBD" class="img-fluid rounded" onerror="this.src='https://via.placeholder.com/300x180/0d0c1d/f43f5e?text=TRACE+AC23.04'">
+                    <span style="display: block; font-size: 10px; color: #fb7185; margin-top: 8px; font-family: var(--font-code);">[Console PostgreSQL Privilèges & pg_dump]</span>
                   </div>
                 </div>
               </div>
@@ -191,8 +189,8 @@
                 <div class="col-lg-4 text-center">
                   <div class="trace-box">
                     <h5 style="font-size: 12px; color: var(--text-muted); text-transform: uppercase;">Trace Pertinente</h5>
-                    <img src="assets/img/trace-ac2305.jpg" alt="Accès Données SQL" class="img-fluid rounded" onerror="this.src='https://via.placeholder.com/300x180/0d0c1d/8b5cf6?text=TRACE+AC23.05'">
-                    <span style="display: block; font-size: 10px; color: #a78bfa; margin-top: 8px; font-family: var(--font-code);">[Code Requêtes Paramétrées & Rendu Web]</span>
+                    <img src="assets/img/trace-ac2305.jpg" alt="Accès Données SQL" class="img-fluid rounded" onerror="this.src='https://via.placeholder.com/300x180/0d0c1d/f43f5e?text=TRACE+AC23.05'">
+                    <span style="display: block; font-size: 10px; color: #fb7185; margin-top: 8px; font-family: var(--font-code);">[Code Requêtes Paramétrées & Rendu Web]</span>
                   </div>
                 </div>
               </div>
@@ -202,9 +200,7 @@
         </div>
       </div>
 
-      <!-- ========================================================
-           CONTENU NIVEAU 1 (BUT 1 - 6 AC OFFICIELS CONSERVÉS)
-      ======================================================== -->
+      <!-- CONTENU NIVEAU 1 (BUT 1 - 6 AC OFFICIELS CONSERVÉS) -->
       <div id="level-1" class="container level-tab-content">
         <div class="timeline-track">
 
@@ -228,8 +224,8 @@
                 <div class="col-lg-4 text-center">
                   <div class="trace-box">
                     <h5 style="font-size: 12px; color: var(--text-muted); text-transform: uppercase;">Trace Pertinente</h5>
-                    <img src="assets/img/trace-ac1301.jpg" alt="Utilisation OS" class="img-fluid rounded" onerror="this.src='https://via.placeholder.com/300x180/0d0c1d/8b5cf6?text=IMAGE+AC13.01'">
-                    <span style="display: block; font-size: 10px; color: #a78bfa; margin-top: 8px; font-family: var(--font-code);">[Capture CLI / Configuration Environnement]</span>
+                    <img src="assets/img/trace-ac1301.jpg" alt="Utilisation OS" class="img-fluid rounded" onerror="this.src='https://via.placeholder.com/300x180/0d0c1d/f43f5e?text=IMAGE+AC13.01'">
+                    <span style="display: block; font-size: 10px; color: #fb7185; margin-top: 8px; font-family: var(--font-code);">[Capture CLI / Configuration Environnement]</span>
                   </div>
                 </div>
               </div>
@@ -256,8 +252,8 @@
                 <div class="col-lg-4 text-center">
                   <div class="trace-box">
                     <h5 style="font-size: 12px; color: var(--text-muted); text-transform: uppercase;">Trace Pertinente</h5>
-                    <img src="assets/img/trace-ac1302.jpg" alt="Modif programme" class="img-fluid rounded" onerror="this.src='https://via.placeholder.com/300x180/0d0c1d/8b5cf6?text=IMAGE+AC13.02'">
-                    <span style="display: block; font-size: 10px; color: #a78bfa; margin-top: 8px; font-family: var(--font-code);">[Extrait Script Python Débogué]</span>
+                    <img src="assets/img/trace-ac1302.jpg" alt="Modif programme" class="img-fluid rounded" onerror="this.src='https://via.placeholder.com/300x180/0d0c1d/f43f5e?text=IMAGE+AC13.02'">
+                    <span style="display: block; font-size: 10px; color: #fb7185; margin-top: 8px; font-family: var(--font-code);">[Extrait Script Python Débogué]</span>
                   </div>
                 </div>
               </div>
@@ -284,8 +280,8 @@
                 <div class="col-lg-4 text-center">
                   <div class="trace-box">
                     <h5 style="font-size: 12px; color: var(--text-muted); text-transform: uppercase;">Trace Pertinente</h5>
-                    <img src="assets/img/trace-ac1303.jpg" alt="Algo" class="img-fluid rounded" onerror="this.src='https://via.placeholder.com/300x180/0d0c1d/8b5cf6?text=IMAGE+AC13.03'">
-                    <span style="display: block; font-size: 10px; color: #a78bfa; margin-top: 8px; font-family: var(--font-code);">[Pseudo-Code vs Traduction Python]</span>
+                    <img src="assets/img/trace-ac1303.jpg" alt="Algo" class="img-fluid rounded" onerror="this.src='https://via.placeholder.com/300x180/0d0c1d/f43f5e?text=IMAGE+AC13.03'">
+                    <span style="display: block; font-size: 10px; color: #fb7185; margin-top: 8px; font-family: var(--font-code);">[Pseudo-Code vs Traduction Python]</span>
                   </div>
                 </div>
               </div>
@@ -312,8 +308,8 @@
                 <div class="col-lg-4 text-center">
                   <div class="trace-box">
                     <h5 style="font-size: 12px; color: var(--text-muted); text-transform: uppercase;">Trace Pertinente</h5>
-                    <img src="assets/img/trace-ac1304.jpg" alt="Site Web" class="img-fluid rounded" onerror="this.src='https://via.placeholder.com/300x180/0d0c1d/8b5cf6?text=IMAGE+AC13.04'">
-                    <span style="display: block; font-size: 10px; color: #a78bfa; margin-top: 8px; font-family: var(--font-code);">[Extrait HTML Structurel / Fichier CSS]</span>
+                    <img src="assets/img/trace-ac1304.jpg" alt="Site Web" class="img-fluid rounded" onerror="this.src='https://via.placeholder.com/300x180/0d0c1d/f43f5e?text=IMAGE+AC13.04'">
+                    <span style="display: block; font-size: 10px; color: #fb7185; margin-top: 8px; font-family: var(--font-code);">[Extrait HTML Structurel / Fichier CSS]</span>
                   </div>
                 </div>
               </div>
@@ -340,8 +336,8 @@
                 <div class="col-lg-4 text-center">
                   <div class="trace-box">
                     <h5 style="font-size: 12px; color: var(--text-muted); text-transform: uppercase;">Trace Pertinente</h5>
-                    <img src="assets/img/trace-ac1305.jpg" alt="Gestion données" class="img-fluid rounded" onerror="this.src='https://via.placeholder.com/300x180/0d0c1d/8b5cf6?text=IMAGE+AC13.05'">
-                    <span style="display: block; font-size: 10px; color: #a78bfa; margin-top: 8px; font-family: var(--font-code);">[Schéma Relationnel / Modèle MCD]</span>
+                    <img src="assets/img/trace-ac1305.jpg" alt="Gestion données" class="img-fluid rounded" onerror="this.src='https://via.placeholder.com/300x180/0d0c1d/f43f5e?text=IMAGE+AC13.05'">
+                    <span style="display: block; font-size: 10px; color: #fb7185; margin-top: 8px; font-family: var(--font-code);">[Schéma Relationnel / Modèle MCD]</span>
                   </div>
                 </div>
               </div>
@@ -368,8 +364,8 @@
                 <div class="col-lg-4 text-center">
                   <div class="trace-box">
                     <h5 style="font-size: 12px; color: var(--text-muted); text-transform: uppercase;">Trace Pertinente</h5>
-                    <img src="assets/img/trace-ac1306.jpg" alt="Collaboratif" class="img-fluid rounded" onerror="this.src='https://via.placeholder.com/300x180/0d0c1d/8b5cf6?text=IMAGE+AC13.06'">
-                    <span style="display: block; font-size: 10px; color: #a78bfa; margin-top: 8px; font-family: var(--font-code);">[Capture Suivi de Projet / Badge Pro]</span>
+                    <img src="assets/img/trace-ac1306.jpg" alt="Collaboratif" class="img-fluid rounded" onerror="this.src='https://via.placeholder.com/300x180/0d0c1d/f43f5e?text=IMAGE+AC13.06'">
+                    <span style="display: block; font-size: 10px; color: #fb7185; margin-top: 8px; font-family: var(--font-code);">[Capture Suivi de Projet / Badge Pro]</span>
                   </div>
                 </div>
               </div>
@@ -391,6 +387,7 @@
 
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/js/ascii-bg.js"></script>
   <script src="assets/js/main.js"></script>
   <script>
     function switchLevel(tabId, btn) {
